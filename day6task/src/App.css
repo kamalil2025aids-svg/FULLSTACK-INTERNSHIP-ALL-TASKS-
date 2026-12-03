@@ -1,0 +1,118 @@
+
+.container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 25px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.form-container,
+.users-container {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin: 10px 0 6px;
+  font-weight: bold;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button {
+  padding: 12px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 6px;
+  background: #26734d;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.message {
+  margin-top: 15px;
+  color: #26734d;
+}
+
+.users-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.refresh-btn {
+  margin-top: 0;
+  background: #444;
+}
+
+.user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.user-card h3 {
+  margin-top: 0;
+}
+
+.user-card p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.delete-btn {
+  background: #c0392b;
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 15px;
+    padding: 10px;
+  }
+
+  .user-card {
+    align-items: flex-start;
+    gap: 10px;
+    flex-direction: column;
+  }
+}
